@@ -78,4 +78,4 @@ http:\/\/www.meineDomain.tld\/**restoreSymlinks.php**
 ___
 Hagen Klemp - 2017-07-13
 
-Dank an **BugBuster** für die Unterstützung bei der Überführung der Erweiterung von Contao 3 auf Contao 4
+Dank an **[BugBuster](https://github.com/BugBuster1701)** für die Unterstützung bei der Überführung der Erweiterung von Contao 3 auf Contao 4
