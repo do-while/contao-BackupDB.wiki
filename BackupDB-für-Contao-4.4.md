@@ -59,8 +59,12 @@ Das manuelle Backup per Download und das AutoBackup per Cronjob kann komprimiert
 * composer.lock
 * restoreSymlinks.php
 
-Das Datenbank-Backup mit den Zusatzinformationen zusammen mit einem gespeicherten FTP-Backup sollten ausreichen, um eine laufende Installation neu aufzusetzen.<br>
-Um die Symlinks wieder herzustellen, speichern Sie die Datei restoreSymlinks.php in das web-Verzeichnis Ihres Contaos und rufen die Datei über http:\/\/www.meineDomain.tld\/**restoreSymlinks.php** auf.
+Das Datenbank-Backup mit den Zusatzinformationen zusammen mit einem gespeicherten FTP-Backup sollten ausreichen, um eine laufende Installation neu aufzusetzen.
+
+
+### Wiederherstellung der Symlinks
+Mit einem komprimierten Backup können Sie die Symlinks wieder herzustellen. Speichern Sie dazu die Datei *restoreSymlinks.php* in das web-Verzeichnis Ihres Contaos und rufen die Datei Sie wie folgt auf:<br>
+http:\/\/www.meineDomain.tld\/**restoreSymlinks.php**
 
 
 ### Anzahl der Backups bei AutoBackupDB
