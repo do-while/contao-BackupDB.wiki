@@ -6,7 +6,7 @@ This module extends the system section in the back end.
 
 
 
-## ![Backup](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconBackup.png) Download MySQL backup
+## ![Backup](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconBackup.png) Download MySQL Backup
 With a mouse click the entire database can be easily saved. The backup file is obtained as a download in order to save it outside the web server, e.g. on your own PC.
 
 ### Automatic backup
@@ -29,53 +29,53 @@ In addition, also website templates for the install tool can be saved. These web
 There is a section "BackupDB settings" in the Contao settings. The backup can be configured here.
 
 
-### Blacklist für Backups
-Bei größeren Datenbanken kann es passieren, dass die maximale Scriptlaufzeit überschritten wird und das Backup vom Server abgebrochen wird. Das Backup ist dann nicht erfolgreich.<br>
-Mit der Blacklist kann verhindert werden, das Daten gespeichert werden, die nicht unbedingt bei einer Wiederherstellung benötigt werden. Die Tabelleninhalte von **tl_log, tl_search, tl_search_index, tl_session, tl_undo und tl_version** sind für den Notfall nicht relevant und brauchen nicht unbedingt gesichert werden. Beispielsweise kann man durch Auslassen des Suchindexes die Scriptlaufzeit meist deutlich verkürzen.
+### Blacklist for backups
+For larger databases, it may happen that the maximum execution time of the script is exceeded and the backup is aborted by the server. The backup is not successful.<br>
+The Blacklist can be used to prevent the data that is not necessarily needed during recovery. The table contents of **tl_log, tl_search, tl_search_index, tl_session, tl_undo and tl_version** are not relevant for the emergency and need not necessarily be saved. For example, by skipping the search index, the script runtime can usually be significantly shortened.
 
-Beispieleintrag in der Blacklist:<br>
+Example entry in the blacklist:<br>
 *tl_log, tl_search, tl_search_index, tl_session, tl_undo, tl_version*
 
 
-### Datentabellen im Website-Template
-In einem Website-Template sind normalerweise nur Inhalte aus den Datenbanktabellen enthalten, die mit tl_ beginnen. Wenn Sie weitere Tabellen mitsichern möchten, tragen Sie die ersten Buchstaben der Tabellen hier ein.
+### Data tables in the website template
+A website template usually contains only content from the database tables that start with tl\_. If you want to back up additional tables, enter the first letters of the tables here.
 
-Beispiel für Core- und MetaModels-Tabellen: *tl\_, mm\_*
-
-
-### Alternativer Pfad für Website-Templates
-Die Website-Template-Dateien werden normalerweise im Verzeichnis templates erstellt, weil das Installtool auch hier diese Dateien erwartet. Wenn Sie die Dateien in einem anderen Verzeichnis speichern möchten, geben Sie den Pfad hier an.
-
-Dateien:
-* .sql &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Template-Datei zum Import im Install Tool
-* .txt &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Textdatei mit einer Kurzanleitung
-* .structure &nbsp; Datei mit der Datenbankstruktur
+Example of Core and MetaModels tables: *tl\_, mm\_*
 
 
-### Backup mit Restoreinfos komprimieren
-Das manuelle Backup per Download und das AutoBackup per Cronjob kann komprimiert werden. Da dazu ein ZIP-Archiv erstellt wird, können weitere wichtige Informationen für ein Restore hinzugefügt werden:
-* Datenbank-Backup
+### Alternative path for website templates
+The website template files are usually created in the templates directory because the install tool also expects these files there. If you want to save the files to a different directory, specify the path here.
+
+Files:
+* .sql &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Template file to import in install tool
+* .txt &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Text file with a short manual
+* .structure &nbsp; File with the database structure
+
+
+### Compress backup with restore informations
+The manual backup by download and the AutoBackup by cron job can be compressed. As a ZIP archive is created, additional important information for a restore can be added:
+* Database backup
 * composer.json
 * composer.lock
 * restoreSymlinks.php
 
-Das Datenbank-Backup mit den Zusatzinformationen zusammen mit einem gespeicherten FTP-Backup sollten ausreichen, um eine laufende Installation neu aufzusetzen.
+The database backup with the additional information together with a saved FTP file backup should be sufficient to restore a running installation.
 
 
-### Anzahl der Backups bei AutoBackupDB
-Beim AutoBackup werden alte Sicherungen nicht gleich überschrieben. Die Backups sind durchnummeriert, wobei die Datei *AutoBackupDB-1* immer das aktuelle Backup enthält. Standardmäßig werden die letzten 3 Backups aufgehoben. In diesem Feld können Sie die Anzahl der Backups festlegen.
+### Number of backups at AutoBackupDB
+AutoBackup does not overwrite old backups immediately. The backups are numbered, with the *AutoBackupDB-1* file always containing the current backup. By default, the last 3 backups are saved. In this field, you can specify the number of backups.
 
 
-### E-Mail-Benachrichtigung nach AutoBackup<br>AutoBackup-Datei anhängen
-Das AutoBackup sendet auf Wunsch nach erfolgreichem Backup eine Mail an den Systemadministrator (siehe Einstellungen), diese Mail kann als Anhang die Backupdatei enthalten. Wenn das Backup komprimiert ist, enthält das ZIP zusätzliche Restoreinfos (siehe oben).
+### E-mail notification after AutoBackup<br>Append AutoBackup file
+The AutoBackup sends a mail to the system administrator (see settings) after successful backup, this mail can contain the backup file as an attachment. If the backup is compressed, the ZIP contains additional restore information (see above).
 
 
-### Wiederherstellung der Symlinks
-Mit einem komprimierten Backup können Sie die Symlinks wieder herzustellen. Speichern Sie dazu die Datei *restoreSymlinks.php* in das web-Verzeichnis Ihres Contaos und rufen die Datei wie folgt auf:<br>
-http:\/\/www.meineDomain.tld\/**restoreSymlinks.php**
+### Restore symlinks
+With a compressed backup you can restore the symlinks. To do this, save the file *restoreSymlinks.php* to the web directory of your Contao and call the file as follows:<br>
+http:\/\/www.myDomain.tld\/**restoreSymlinks.php**
 
 
 ___
 Hagen Klemp - 2017-07-13
 
-Dank an **BugBuster** für die Unterstützung bei der Überführung der Erweiterung von Contao 3 auf Contao 4
+Thanks to **BugBuster** for assisting in transferring the extension from Contao 3 to Contao 4
