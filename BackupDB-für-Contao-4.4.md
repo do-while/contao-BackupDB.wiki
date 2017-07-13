@@ -8,7 +8,7 @@ Dieses Modul erweitert den Systembereich im Backend.
 
 ## Download MySQL-Backup
 
-![Backup](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconBackup.png)Mit einem Mausklick kann auf einfache Weise die komplette Datenbank gesichert werden. Die Backupdatei erhält man als Download um sie außerhalb des Webservers sichern zu können, z.B. auf dem eigenen PC.
+<span style="float:left">![Backup](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconBackup.png)</span>Mit einem Mausklick kann auf einfache Weise die komplette Datenbank gesichert werden. Die Backupdatei erhält man als Download um sie außerhalb des Webservers sichern zu können, z.B. auf dem eigenen PC.
 
 ### Automatisches Backup
 
