@@ -5,25 +5,25 @@
 Dieses Modul erweitert den Systembereich im Backend.
 
 
-== Download MySQL-Backup ==
+## Download MySQL-Backup
 
 [[Image:]]Mit einem Mausklick kann auf einfache Weise die komplette Datenbank gesichert werden. Die Backupdatei erhält man als Download um sie außerhalb des Webservers sichern zu können, z.B. auf dem eigenen PC.
 
-=== Automatisches Backup ===
+### Automatisches Backup
 
 Mit einem Server-Cronjob ist es möglich regelmäßige Backups der Datenbank ausführen und auf dem Webspace zu speichern. Rufen Sie dazu die folgende URL auf:
 
 http://www.meineDomain.tld/'''BackupDB/autobackup'''
 
 
-== Website-Template erstellen ==
+## Website-Template erstellen
 
 [[Image:]]Zusätzlich können auch Website-Templates für den Install Tool gespeichert werden. Diese Website-Templates können im InstallTool geladen werden.
 
 '''ACHTUNG!''' Die Website-Templates eignen sich '''NICHT''' zur Übertragung einer Datensicherung auf ein anderes Contao-Release, da sich dabei in der Regel die Datenbank-Struktur ändert.
 
 
-== Einstellungen ==
+## Einstellungen
 
 In den Einstellungen von Contao gibt es einen Abschnitt „BackupDB Einstellungen“. Hier kann das Backup konfiguriert werden.
 
