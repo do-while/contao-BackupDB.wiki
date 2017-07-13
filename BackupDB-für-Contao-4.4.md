@@ -63,7 +63,7 @@ Das Datenbank-Backup mit den Zusatzinformationen zusammen mit einem gespeicherte
 
 
 ### Wiederherstellung der Symlinks
-Mit einem komprimierten Backup können Sie die Symlinks wieder herzustellen. Speichern Sie dazu die Datei *restoreSymlinks.php* in das web-Verzeichnis Ihres Contaos und rufen die Datei Sie wie folgt auf:<br>
+Mit einem komprimierten Backup können Sie die Symlinks wieder herzustellen. Speichern Sie dazu die Datei *restoreSymlinks.php* in das web-Verzeichnis Ihres Contaos und rufen die Datei wie folgt auf:<br>
 http:\/\/www.meineDomain.tld\/**restoreSymlinks.php**
 
 
