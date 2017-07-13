@@ -1,32 +1,32 @@
 # contao-BackupDB
 
-**Sicherung der Contao-Datenbank, automatisches Backup, Erstellung von Website-Templates für das Install Tool**
+**Backup of the Contao database, automatic backup, creation of website template for the install tool**
 
-Dieses Modul erweitert den Systembereich im Backend.
-
-
-
-## ![Backup](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconBackup.png) Download MySQL-Backup
-Mit einem Mausklick kann auf einfache Weise die komplette Datenbank gesichert werden. Die Backupdatei erhält man als Download um sie außerhalb des Webservers sichern zu können, z.B. auf dem eigenen PC.
-
-### Automatisches Backup
-
-Mit einem Server-Cronjob ist es möglich regelmäßige Backups der Datenbank ausführen und auf dem Webspace zu speichern. Rufen Sie dazu die folgende URL auf:
-
-http:\/\/www.meineDomain.tld\/**BackupDB\/autobackup**
+This module extends the system section in the back end.
 
 
 
-## ![Template](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconTemplate.png) Website-Template erstellen
-Zusätzlich können auch Website-Templates für das Install Tool gespeichert werden. Diese Website-Templates können im InstallTool geladen werden.
+## ![Backup](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconBackup.png) Download MySQL backup
+With a mouse click the entire database can be easily saved. The backup file is obtained as a download in order to save it outside the web server, e.g. on your own PC.
 
-**ACHTUNG!** Die Website-Templates eignen sich **NICHT** zur Übertragung einer Datensicherung auf ein anderes Contao-Release, da sich dabei in der Regel die Datenbank-Struktur ändert.
+### Automatic backup
+
+With a server cronjob, it is possible to run regular backups of the database and save them on the webspace. To do this, call the following URL with cron:
+
+http:\/\/www.myDomain.tld\/**BackupDB\/autobackup**
 
 
 
-## Einstellungen
+## ![Template](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconTemplate.png) Create website template
+In addition, also website templates for the install tool can be saved. These website templates can be loaded in the install tool of Contao.
 
-In den Einstellungen von Contao gibt es einen Abschnitt „BackupDB Einstellungen“. Hier kann das Backup konfiguriert werden.
+**ATTENTION!** The website templates are **NOT** for transferring a backup to another Contao release, because the different database structures exist.
+
+
+
+## Settings
+
+There is a section "BackupDB settings" in the Contao settings. The backup can be configured here.
 
 
 ### Blacklist für Backups
