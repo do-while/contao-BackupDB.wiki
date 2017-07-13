@@ -38,7 +38,7 @@ Beispieleintrag in der Blacklist:<br>
 
 
 ### Datentabellen im Website-Template
-In einem Website-Template sind normalerweise nur Datenbanktabellen enthalten, die mit tl_ beginnen. Wenn Sie weitere Tabellen mitsichern möchten, tragen Sie die die ersten Buchstaben der Tabellen hier ein. Beispiel „tl_, mm_“ für Core- und MetaModels-Tabellen.
+In einem Website-Template sind normalerweise nur Inhalte aus den Datenbanktabellen enthalten, die mit tl_ beginnen. Wenn Sie weitere Tabellen mitsichern möchten, tragen Sie die ersten Buchstaben der Tabellen hier ein. Beispiel *tl\_, mm\_* für Core- und MetaModels-Tabellen.
 
 
 ### Alternativer Pfad für Website-Templates
