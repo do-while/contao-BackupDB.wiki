@@ -47,8 +47,8 @@ Beispiel für Core- und MetaModels-Tabellen: *tl\_, mm\_*
 Die Website-Template-Dateien werden normalerweise im Verzeichnis templates erstellt, weil das Installtool auch hier diese Dateien erwartet. Wenn Sie die Dateien in einem anderen Verzeichnis speichern möchten, geben Sie den Pfad hier an.
 
 Dateien:
-* .sql &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Template-Datei zum Import im Install Tool
-* .txt &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Textdatei mit einer Kurzanleitung
+* .sql &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Template-Datei zum Import im Install Tool
+* .txt &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Textdatei mit einer Kurzanleitung
 * .structure &nbsp; Datei mit der Datenbankstruktur
 
 
