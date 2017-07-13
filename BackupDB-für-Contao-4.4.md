@@ -31,8 +31,9 @@ In den Einstellungen von Contao gibt es einen Abschnitt „BackupDB Einstellunge
 
 ### Blacklist für Backups
 Bei größeren Datenbanken kann es passieren, dass die maximale Scriptlaufzeit überschritten wird und das Backup vom Server abgebrochen wird. Das Backup ist dann nicht erfolgreich.<br>
-Mit der Blacklist kann verhindert werden, das Daten gespeichert werden, die nicht unbedingt bei einer Wiederherstellung benötigt werden. Die Tabelleninhalte von **tl_log, tl_search, tl_search_index, tl_session, tl_undo und tl_version** sind für den Notfall nicht relevant und brauchen nicht unbedingt gesichert werden. Beispielsweise kann man durch Auslassen des Suchindexes die Scriptlaufzeit meist deutlich verkürzen.Eintrag in der Blacklist:
+Mit der Blacklist kann verhindert werden, das Daten gespeichert werden, die nicht unbedingt bei einer Wiederherstellung benötigt werden. Die Tabelleninhalte von **tl_log, tl_search, tl_search_index, tl_session, tl_undo und tl_version** sind für den Notfall nicht relevant und brauchen nicht unbedingt gesichert werden. Beispielsweise kann man durch Auslassen des Suchindexes die Scriptlaufzeit meist deutlich verkürzen.
 
+Beispieleintrag in der Blacklist:<br>
 *tl_log, tl_search, tl_search_index, tl_session, tl_undo, tl_version*
 
 
