@@ -1,4 +1,4 @@
-= contao-BackupDB =
+# contao-BackupDB
 
 '''Sicherung der Contao-Datenbank, automatisches Backup, Erstellung von Website-Templates für das Install Tool'''
 
