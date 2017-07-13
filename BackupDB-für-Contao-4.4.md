@@ -18,7 +18,7 @@ http:\/\/www.meineDomain.tld\/**BackupDB\/autobackup**
 
 
 ## ![Template](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconTemplate.png) Website-Template erstellen
-Zusätzlich können auch Website-Templates für den Install Tool gespeichert werden. Diese Website-Templates können im InstallTool geladen werden.
+Zusätzlich können auch Website-Templates für das Install Tool gespeichert werden. Diese Website-Templates können im InstallTool geladen werden.
 
 **ACHTUNG!** Die Website-Templates eignen sich **NICHT** zur Übertragung einer Datensicherung auf ein anderes Contao-Release, da sich dabei in der Regel die Datenbank-Struktur ändert.
 
