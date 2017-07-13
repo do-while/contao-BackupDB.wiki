@@ -13,7 +13,7 @@ Dieses Modul erweitert den Systembereich im Backend.
 
 Mit einem Server-Cronjob ist es möglich regelmäßige Backups der Datenbank ausführen und auf dem Webspace zu speichern. Rufen Sie dazu die folgende URL auf:
 
-http://www.meineDomain.tld/**BackupDB/autobackup**
+http:\/\/www.meineDomain.tld\/**BackupDB\/autobackup**
 
 
 ## Website-Template erstellen
