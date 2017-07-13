@@ -63,11 +63,11 @@ Das Datenbank-Backup mit den Zusatzinformationen zusammen mit einem gespeicherte
 
 
 ### Anzahl der Backups bei AutoBackupDB
-Beim AutoBackup werden alte Sicherungen nicht gleich überschrieben. Die Backups sind durchnummeriert, wobei die AutoBackup-1 immer die aktuelle Backup-Datei ist. Standardmäßig werden die letzten 3 Backups aufgehoben. In diesem Feld können Sie die Anzahl der Backups festlegen.
+Beim AutoBackup werden alte Sicherungen nicht gleich überschrieben. Die Backups sind durchnummeriert, wobei die Datei *AutoBackupDB-1* immer das aktuelle Backup enthält. Standardmäßig werden die letzten 3 Backups aufgehoben. In diesem Feld können Sie die Anzahl der Backups festlegen.
 
 
 ### E-Mail-Benachrichtigung nach AutoBackup<br>AutoBackup-Datei anhängen
-Das AutoBackup sendet auf Wunsch nach erfolgreichem Backup eine Mail an den Systemadministrator (Einstellungen), diese Mail kann die Backupdatei enthalten. Wenn das Backup komprimiert ist, enthält das ZIP zusätzliche Restoreinfos (siehe oben).
+Das AutoBackup sendet auf Wunsch nach erfolgreichem Backup eine Mail an den Systemadministrator (siehe Einstellungen), diese Mail kann als Anhang die Backupdatei enthalten. Wenn das Backup komprimiert ist, enthält das ZIP zusätzliche Restoreinfos (siehe oben).
 
 
 ### Wiederherstellung der Symlinks
@@ -77,4 +77,5 @@ http:\/\/www.meineDomain.tld\/**restoreSymlinks.php**
 
 ___
 Hagen Klemp - 2017-07-13
+
 Dank an **BugBuster** für die Unterstützung bei der Überführung der Erweiterung von Contao 3 auf Contao 4
