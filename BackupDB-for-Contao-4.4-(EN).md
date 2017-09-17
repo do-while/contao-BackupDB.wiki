@@ -15,6 +15,15 @@ With a server cronjob, it is possible to run regular backups of the database and
 
 http:\/\/www.myDomain.tld\/**BackupDB\/autobackup**
 
+**From version 1.2:**<br>
+To prevent spamming, you can enter an identifier in the settings, which must be given as a variable to the AutoBackup call. Without this variable no backup will be created. This allows you to customize the call.
+
+**Example:**<br>
+Input in the settings "Individual call parameter": mEXde3iD<br>
+Call: http:\/\/www.meineDomain.tld\/**BackupDB\/autobackup?mEXde3iD**
+
+
+
 
 
 ## ![Template](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconTemplate.png) Create website template
