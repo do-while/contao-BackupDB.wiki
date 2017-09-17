@@ -85,6 +85,6 @@ http:\/\/www.myDomain.tld\/**restoreSymlinks.php**
 
 
 ___
-Softleister - 2017-07-13
+Softleister - 2017-09-17
 
 Thanks to **[BugBuster](https://github.com/BugBuster1701)** for assisting in transferring the extension from Contao 3 to Contao 4
