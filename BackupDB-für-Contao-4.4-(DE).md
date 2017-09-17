@@ -15,6 +15,13 @@ Mit einem Server-Cronjob ist es möglich regelmäßige Backups der Datenbank aus
 
 http:\/\/www.meineDomain.tld\/**BackupDB\/autobackup**
 
+**Ab Version 1.2:**<br>
+Um Spamming zu verhindern, kann in den Einstellungen eine Kennung eingegeben werden, die als Variable dem AutoBackup-Aufruf mitgegeben werden muss. Ohne diese Variable wird kein Backup erstellt. Damit läßt sich der Aufruf individualisieren.
+
+**Beispiel:**<br>
+Eingabe in den Einstellungen "Individueller Aufrufparameter": mEXde3iD<br>
+Aufruf: http:\/\/www.meineDomain.tld\/**BackupDB\/autobackup?mEXde3iD**
+
 
 
 ## ![Template](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconTemplate.png) Website-Template erstellen
