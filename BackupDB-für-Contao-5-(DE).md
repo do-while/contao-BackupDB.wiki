@@ -6,7 +6,7 @@ Dieses Modul erweitert den Systembereich im Backend.
 
 
 
-## ![Backup](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconBackup.png) Download MySQL-Backup
+## ![Backup](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconBackup.svg) Download MySQL-Backup
 Mit einem Mausklick kann auf einfache Weise die komplette Datenbank gesichert werden. Die Backupdatei erhält man als Download um sie außerhalb des Webservers sichern zu können, z.B. auf dem eigenen PC.
 
 ### Automatisches Backup
@@ -23,7 +23,7 @@ Aufruf: http:\/\/www.meineDomain.tld\/**BackupDB\/autobackup?mEXde3iD**
 
 
 
-## ![Template](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconTemplate.png) Website-Template erstellen
+## ![Template](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconTemplate.svg) Website-Template erstellen
 Zusätzlich können auch Website-Templates für das Install Tool gespeichert werden. Diese Website-Templates können im InstallTool geladen werden.
 
 **ACHTUNG!** Die Website-Templates eignen sich **NICHT** zur Übertragung einer Datensicherung auf ein anderes Contao-Release, da sich dabei in der Regel die Datenbank-Struktur ändert.
