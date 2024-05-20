@@ -15,7 +15,6 @@ Mit einem Server-Cronjob ist es möglich regelmäßige Backups der Datenbank aus
 
 http:\/\/www.meineDomain.tld\/**BackupDB\/autobackup**
 
-**Ab Version 1.2:**<br>
 Um Spamming zu verhindern, kann in den Einstellungen eine Kennung eingegeben werden, die als Variable dem AutoBackup-Aufruf mitgegeben werden muss. Ohne diese Variable wird kein Backup erstellt. Damit läßt sich der Aufruf individualisieren.
 
 **Beispiel:**<br>
@@ -54,7 +53,7 @@ Beispiel für Core- und MetaModels-Tabellen: *tl\_, mm\_*
 Die Website-Template-Dateien werden normalerweise im Verzeichnis templates erstellt, weil das Installtool auch hier diese Dateien erwartet. Wenn Sie die Dateien in einem anderen Verzeichnis speichern möchten, geben Sie den Pfad hier an.
 
 Dateien:
-* .sql &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Template-Datei zum Import im Install Tool
+* .sql &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Template-Datei zum Import
 * .txt &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Textdatei mit einer Kurzanleitung
 * .structure &nbsp; Datei mit der Datenbankstruktur
 
@@ -64,6 +63,9 @@ Das manuelle Backup per Download und das AutoBackup per Cronjob kann komprimiert
 * Datenbank-Backup
 * composer.json
 * composer.lock
+* localconfig.php
+* .env
+* .env.local
 * restoreSymlinks.php
 
 Das Datenbank-Backup mit den Zusatzinformationen zusammen mit einem gespeicherten FTP-Backup sollten ausreichen, um eine laufende Installation neu aufzusetzen.
@@ -83,6 +85,6 @@ http:\/\/www.meineDomain.tld\/**restoreSymlinks.php**
 
 
 ___
-Softleister - 2017-09-17
+Softleister - 2024-05-20
 
 Dank an **[BugBuster](https://github.com/BugBuster1701)** für die Unterstützung bei der Überführung der Erweiterung von Contao 3 auf Contao 4
