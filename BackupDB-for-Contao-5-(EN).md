@@ -6,7 +6,7 @@ This module extends the system section in the back end.
 
 
 
-## ![Backup](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconBackup.png) Download MySQL Backup
+## ![Backup](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconBackup.svg) Download MySQL Backup
 With a mouse click the entire database can be easily saved. The backup file is obtained as a download in order to save it outside the web server, e.g. on your own PC.
 
 ### Automatic backup
@@ -15,7 +15,6 @@ With a server cronjob, it is possible to run regular backups of the database and
 
 http:\/\/www.myDomain.tld\/**BackupDB\/autobackup**
 
-**From version 1.2:**<br>
 To prevent spamming, you can enter an identifier in the settings, which must be given as a variable to the AutoBackup call. Without this variable no backup will be created. This allows you to customize the call.
 
 **Example:**<br>
@@ -26,7 +25,7 @@ Call: http:\/\/www.meineDomain.tld\/**BackupDB\/autobackup?mEXde3iD**
 
 
 
-## ![Template](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconTemplate.png) Create website template
+## ![Template](https://github.com/do-while/contao-BackupDB/blob/master/src/Resources/public/iconTemplate.svg) Create website template
 In addition, also website templates for the install tool can be saved. These website templates can be loaded in the install tool of Contao.
 
 **ATTENTION!** The website templates are **NOT** for transferring a backup to another Contao release, because the different database structures exist.
@@ -56,7 +55,7 @@ Example of Core and MetaModels tables: *tl\_, mm\_*
 The website template files are usually created in the templates directory because the install tool also expects these files there. If you want to save the files to a different directory, specify the path here.
 
 Files:
-* .sql &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Template file to import in install tool
+* .sql &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Template file to import
 * .txt &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Text file with a short manual
 * .structure &nbsp; File with the database structure
 
@@ -66,6 +65,9 @@ The manual backup by download and the AutoBackup by cron job can be compressed. 
 * Database backup
 * composer.json
 * composer.lock
+* localconfig.php
+* .env
+* .env.local
 * restoreSymlinks.php
 
 The database backup with the additional information together with a saved FTP file backup should be sufficient to restore a running installation.
@@ -85,6 +87,6 @@ http:\/\/www.myDomain.tld\/**restoreSymlinks.php**
 
 
 ___
-Softleister - 2017-09-17
+Softleister - 2024-05-20
 
 Thanks to **[BugBuster](https://github.com/BugBuster1701)** for assisting in transferring the extension from Contao 3 to Contao 4
